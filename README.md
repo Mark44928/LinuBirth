@@ -1,86 +1,64 @@
 # LinuBirth
 
+**The pretty useless countdown to Linus Torvalds' birthday (December 28).**
+
+Cool visuals, a portrait of Linus, four drifting Tuxes, and a confetti party when the big day arrives. Web + CLI. Zero dependencies.
+
+**→ Live site:** https://mark44928.github.io/LinuBirth/
+
 [![Pages](https://github.com/Mark44928/LinuBirth/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/Mark44928/LinuBirth/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Made with love](https://img.shields.io/badge/made%20with-%E2%9D%A4-red.svg)](https://mark44928.github.io/LinuBirth/)
 
-**→ Live site: https://mark44928.github.io/LinuBirth/**
-
 <img src="docs/screenshot.png" width="760" alt="LinuBirth screenshot">
 
-The pretty useless countdown to Linus Torvalds' birthday (December 28). Cool human-looking visuals, a portrait of Linus, four drifting Tuxes, and a confetti party when the big day arrives.
+## Quick start (CLI)
 
-## CLI mode (runs in Termux / any terminal)
+Works in Termux and any terminal. Python 3 standard library only:
 
-No browser? No problem. The same countdown runs right in your terminal — Python 3 standard library only, no dependencies:
-
-```
+```bash
 python3 linubirth.py            # live countdown, updates every second
-python3 linubirth.py --once     # print once and exit (scripts, pipes)
+python3 linubirth.py --once     # print once and exit
 python3 linubirth.py --no-color # no ANSI colors
 ```
 
 <img src="docs/screenshot-cli.png" width="640" alt="LinuBirth CLI screenshot">
 
-```
-LinuBirth  —  countdown to Dec 28
-
-      .--.
-     |o_o |
-     |:_/ |
-    //   \ \
-   (|     | )
-  /'\_   _/`\
-  \___)=(___/
-
- 32d  14h   1m  54s
-```
-
 On December 28 it flips to a "HAPPY BIRTHDAY LINUS!" banner.
 
-## Share it
+## Web version
 
-Spread the word — the site has a built-in share button (Web Share API, with a copy-link fallback). Or share directly:
+Open the live site for the full experience with drifting Tuxes and confetti.
 
-- https://mark44928.github.io/LinuBirth/
+Share it — the site has a built-in share button (Web Share API + copy-link fallback). Social previews are configured.
 
-Social previews (Open Graph / Twitter cards) are configured, so links unfurl nicely with a screenshot of the site.
+## Related Mark44928 projects
+
+- [TuxMorph](https://github.com/Mark44928/TuxMorph) — living ASCII Tux that reacts to your system
+- [SnakTUI](https://github.com/Mark44928/SnakTUI) — neon terminal Snake
+- [Solvamath](https://github.com/Mark44928/Solvamath) — terminal math puzzle game
+- [Greenit](https://github.com/Mark44928/Greenit) · [Bluney](https://github.com/Mark44928/Bluney) · [Yellen](https://github.com/Mark44928/Yellen) — theme families
+- Full hub: [Mark44928](https://mark44928.github.io/Mark44928/)
 
 ## Running locally
 
-```
+```bash
 make start        # python3 -m http.server on :8080
 make check        # sanity check
 ```
 
-Then open `http://localhost:8080`.
+## Image & Fonts
 
-## GitHub Pages
+Portrait of Linus Torvalds (December 2002) from Wikimedia Commons (CC BY-SA 3.0 / GFDL).
 
-1. Create this repo on GitHub (empty, no README), push this branch.
-2. Settings → Pages → Build and deployment → Branch: `gh-pages`, folder: `/ (root)`.
-3. Site publishes at `https://<user>.github.io/LinuBirth/`.
+Fonts (Comic Neue, Patrick Hand) bundled locally under SIL Open Font License.
 
-## Image
+## License
 
-Portrait of Linus Torvalds (December 2002) from Wikimedia Commons:
-https://commons.wikimedia.org/wiki/File:Linus_Torvalds.jpeg
-Licensed CC BY-SA 3.0 / GFDL.
-
-## Fonts
-
-Bundled in `assets/fonts/` (woff2, served locally, no CDN):
-- **Comic Neue** (400, 700) — the "good Comic Sans", body text
-- **Patrick Hand** (400) — hand-drawn headings
-
-Both from Google Fonts, SIL Open Font License.
+MIT.
 
 ---
 
 <div align="center">
-<img width="100%" src="https://api.star-history.com/svg?repos=Mark44928/LinuBirth&amp;type=Date" alt="Star history" />
+<img width="100%" src="https://api.star-history.com/svg?repos=Mark44928/LinuBirth&type=Date" alt="Star history" />
 </div>
-
----
-
-**More projects:** [Mark44928's hub](https://mark44928.github.io/Mark44928/) — a family of dependency-free tools for Termux, Linux, and the terminal.
