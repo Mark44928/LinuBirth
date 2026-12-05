@@ -1,5 +1,7 @@
 # LinuBirth
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **The pretty useless countdown to Linus Torvalds' birthday (December 28).**
 
 Cool visuals, a portrait of Linus, four drifting Tuxes, and a confetti party when the big day arrives. Web + CLI. Zero dependencies.
