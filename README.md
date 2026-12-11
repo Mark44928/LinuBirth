@@ -14,6 +14,14 @@ Cool visuals, a portrait of Linus, four drifting Tuxes, and a confetti party whe
 
 <img src="docs/screenshot.png" width="760" alt="LinuBirth screenshot">
 
+<!-- screenshots -->
+
+## Screenshots
+
+![LinuBirth countdown (live)](docs/screenshot-web.png)
+
+![LinuBirth CLI](docs/screenshot-term.png)
+
 ## Quick start (CLI)
 
 Works in Termux and any terminal. Python 3 standard library only:
