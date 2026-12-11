@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Countdown to Linus Torvalds birthday (Dec 28) with drifting Tuxes. CLI + web page for Termux and Linux."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = "MIT"
 authors = [{ name = "Mark44928" }]
 keywords = ["termux", "linux", "cli"]
 
